@@ -16,6 +16,12 @@ The project is aimed at server-side and backend use cases where state transition
 go get github.com/janmbaco/go-redux/v2
 ```
 
+## Prepare a typed batch
+
+Import `github.com/janmbaco/go-redux/v2/batch` to prepare a private, validated
+candidate for a later commit by the caller. See the [batch contract and runnable
+examples](docs/typed-batches.md).
+
 ## Design Goals
 
 - Typed actions with explicit payloads
