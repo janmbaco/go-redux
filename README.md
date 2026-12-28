@@ -7,7 +7,7 @@ The project is aimed at server-side and backend use cases where state transition
 ## Status
 
 - Module path: `github.com/janmbaco/go-redux/v2`
-- Go version: `1.26+` (use a supported, patched toolchain; root CI tests Go 1.26.11 and 1.27.4)
+- Go version: `1.26+` (use a supported, patched toolchain; root CI tests Go 1.26.11 and 1.27.5)
 - Integration point for dependency injection and infrastructure concerns: `github.com/janmbaco/go-infrastructure/v2`
 
 ## Installation
@@ -15,6 +15,12 @@ The project is aimed at server-side and backend use cases where state transition
 ```bash
 go get github.com/janmbaco/go-redux/v2
 ```
+
+## Prepare a typed batch
+
+Import `github.com/janmbaco/go-redux/v2/batch` to prepare a private, validated
+candidate for a later commit by the caller. See the [batch contract and runnable
+examples](docs/typed-batches.md).
 
 ## Design Goals
 
